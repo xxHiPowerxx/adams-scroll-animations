@@ -1,0 +1,16 @@
+/**
+ * Adams Scroll Animations — editor styles.
+ *
+ * The editor canvas intentionally does NOT run the scroll animation (blocks
+ * must stay fully visible and editable). This file only carries small tweaks
+ * for the inspector panel; animation preview is a frontend-only concern.
+ *
+ * @package AdamsScrollAnimations
+ */
+
+.components-panel__body .adams-scroll-animations-hint {
+	margin-top: 0.5em;
+	color: #757575;
+	font-size: 12px;
+	font-style: italic;
+}

@@ -1,0 +1,57 @@
+/**
+ * Adams Scroll Animations — frontend styles.
+ *
+ * Initial (hidden) state on [data-adams-scroll]; the .adams-is-visible class
+ * (added by frontend.js when the trigger fires) transitions each element into
+ * place. All animation is opacity + transform only, for compositor-friendly
+ * perf.
+ *
+ * Per-element delay is driven entirely by an inline `transition-delay` set by
+ * frontend.js (base delay + group-anchored stagger offset, uncapped), so there
+ * are no fixed delay-step rules here anymore.
+ *
+ * @package AdamsScrollAnimations
+ */
+
+[data-adams-scroll] {
+	opacity: 0;
+	transition-property: opacity, transform;
+	transition-duration: 0.7s;
+	transition-timing-function: cubic-bezier( 0.22, 0.61, 0.36, 1 );
+	will-change: opacity, transform;
+}
+
+/* Starting transforms per animation type. */
+[data-adams-animation="fade-in"] {
+	transform: none;
+}
+
+[data-adams-animation="slide-up"] {
+	transform: translateY( 2.5em );
+}
+
+[data-adams-animation="slide-left"] {
+	/* Element starts to the right, slides left into place. */
+	transform: translateX( 2.5em );
+}
+
+[data-adams-animation="slide-right"] {
+	/* Element starts to the left, slides right into place. */
+	transform: translateX( -2.5em );
+}
+
+/* Resting (visible) state — applied once the trigger fires. */
+[data-adams-scroll].adams-is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+/* Respect users who prefer reduced motion: no transition, always visible. */
+@media ( prefers-reduced-motion: reduce ) {
+	[data-adams-scroll] {
+		opacity: 1;
+		transform: none;
+		transition: none;
+		will-change: auto;
+	}
+}

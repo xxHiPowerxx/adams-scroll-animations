@@ -1,0 +1,74 @@
+/**
+ * Adams Scroll Animations — admin settings page styles.
+ *
+ * @package AdamsScrollAnimations
+ */
+
+.adams-scroll-settings .adams-scroll-group {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 1em 1.25em 1.25em;
+	margin: 0 0 1em;
+	max-width: 900px;
+}
+
+.adams-scroll-settings .adams-scroll-group-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 0.75em;
+	padding-bottom: 0.5em;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.adams-scroll-settings .adams-scroll-group-title {
+	font-weight: 600;
+}
+
+.adams-scroll-settings .adams-scroll-group-buttons .button-link {
+	margin-left: 0.75em;
+}
+
+.adams-scroll-settings .adams-scroll-delete {
+	color: #b32d2e;
+}
+
+.adams-scroll-settings .adams-scroll-field {
+	margin-bottom: 0.75em;
+}
+
+.adams-scroll-settings .adams-scroll-field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.25em;
+	font-size: 0.85em;
+}
+
+.adams-scroll-settings .adams-scroll-field-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 160px, 1fr ) );
+	gap: 0.75em 1em;
+	align-items: end;
+}
+
+.adams-scroll-settings .adams-scroll-field-grid input[type="number"],
+.adams-scroll-settings .adams-scroll-field-grid select {
+	width: 100%;
+}
+
+.adams-scroll-settings .adams-scroll-field-checkbox {
+	display: flex;
+	align-items: center;
+}
+
+.adams-scroll-settings .adams-scroll-field-checkbox label {
+	margin-bottom: 0;
+	display: flex;
+	align-items: center;
+	gap: 0.4em;
+}
+
+.adams-scroll-settings .adams-scroll-actions-row {
+	margin: 0.5em 0 1.5em;
+}
